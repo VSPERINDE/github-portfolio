@@ -3,7 +3,29 @@ import { Briefcase } from "lucide-react";
 
 const experienceData = [
   {
-    role: "Senior Application Support Analyst",
+    role: "Systems Officer Co-op – GovTechON Co-op Program (4 months)",
+    company: "Ministry of Public and Business Service Delivery and Procurement (MPBSDP)",
+    period: "Jan 2026 – Apr 2026",
+    description: [
+      "Supported the Virtualization and Cloud Support Team in Data Centre Operations to help maintain reliable infrastructure services.",
+      "Worked with VMware, vCenter, Solaris, Red Hat, UNIX, Linux, OpenShift, Azure, and Windows operating systems in a production support environment.",
+      "Assisted with OS patching processes and configuration activities to support secure and up-to-date server environments.",
+      "Prepared technical specifications, documentation, and reports using Microsoft Office tools to support infrastructure services and technology roadmaps.",
+      "Strengthened knowledge of server operations, infrastructure support, and operational documentation practices.",
+    ],
+  },
+  {
+    role: "IT Technician (Part-time Contract)",
+    company: "AGMN Networks Inc.",
+    period: "Oct 2025 – Dec 2025",
+    description: [
+      "Address newly created tickets and follow up with clients, walking through solutions to their issues.",
+      "Perform On-site installations of new desktops, laptops, and servers, transferring important information using a variety of methods based on client needs",
+      "Manage client Microsoft 365 and Azure cloud resources, including user accounts, permissions, and security settings to ensure smooth operations.",
+    ],
+  },
+  {
+    role: "Application Support Analyst II",
     company: "Dell Technologies",
     period: "May 2023 – Feb 2025",
     description: [

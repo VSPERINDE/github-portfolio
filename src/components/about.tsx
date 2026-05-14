@@ -20,10 +20,11 @@ export default function About() {
             About Me
           </h2>
           <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-            Dedicated and forward-thinking Software Engineer seeking a challenging position where I can leverage my technical expertise, problem-solving skills, and passion for innovation to drive impactful solutions. With a strong foundation in software development and a track record of collaborating effectively with cross-functional teams, I aim to enhance user experiences and contribute to the achievement of business objectives. Committed to continuous learning and growth, I aspire to be an integral part of a dynamic team that values creativity, efficiency, and excellence in delivering cutting-edge solutions.
+            Dedicated and forward-thinking Application & IT Support Professional seeking a challenging position where I can leverage my technical expertise, problem-solving skills, and passion for innovation to drive impactful solutions. With a strong foundation in software development and system administration, and a track record of collaborating effectively with cross-functional teams, I aim to enhance user experiences and contribute to the achievement of business objectives. Committed to continuous learning and growth, I aspire to be an integral part of a dynamic team that values creativity, efficiency, and excellence in delivering cutting-edge solutions.
           </p>
           <div className="flex flex-wrap gap-2">
             <Badge>Software Engineering</Badge>
+            <Badge>System Administration</Badge>
             <Badge>ITSM Support</Badge>
             <Badge>ITIL Foundation</Badge>
             <Badge>Cloud Computing</Badge>
